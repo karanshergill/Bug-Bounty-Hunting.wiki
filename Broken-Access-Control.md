@@ -1,4 +1,4 @@
-#### What is Access Control?
+## What is Access Control?
 In the context of web applications, access control is dependent on authentication and session management.
 
 - Authentication confirms that the user is who they say they are.
