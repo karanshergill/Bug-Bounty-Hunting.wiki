@@ -1,6 +1,25 @@
 ### Where do SQL injection vulnerabilities usually occur?
 
-SQL injection vulnerabilities can occur at any location within the query and within different query types. However, most of them occur within the `WHERE` clause of a `SELECT` query. 
+SQL injection vulnerabilities can occur at any location within the query and within different query types. 
+
+However, most of them occur within the `WHERE` clause of a `SELECT` query. 
+Example:
+```
+https://insecure-website.com/products?category=Gifts
+```
+```
+SELECT * FROM products WHERE category = 'Gifts' AND released = 1
+```
+
+```
+https://insecure-website.com/products?category=Gifts'--
+```
+```
+SELECT * FROM products WHERE category = 'Gifts'--' AND released = 1
+```
+```
+https://insecure-website.com/products?category=Gifts'+OR+1=1--
+```
 
 #### Some other common locations where SQL injection arises are:
 
