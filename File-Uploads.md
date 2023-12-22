@@ -1,6 +1,6 @@
 - Start testing for `.txt` to check how strict the filter actually is.
 - If the `.txt` file upload is successful it means the file extension is trusted server side.
-- Increase impact by trying to upload a `.html`, `.php`, `.xml` file.
+- Increase impact by trying to upload a `.html`, `.php`, `.jsp`, `.xml` file.
 
 
 `filename="malicious.jpg%0d%0a.html"`
